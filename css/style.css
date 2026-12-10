@@ -944,6 +944,7 @@ section h2 {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .project-card,
     .project-card a.project-button {
         transition: none;
@@ -951,6 +952,221 @@ section h2 {
 
     .project-card:hover,
     .project-card a.project-button:hover {
+        transform: none;
+    }
+}
+
+
+/* =========================
+   WHAT I LEARNED FROM OTHERS
+========================= */
+
+.nav-links {
+    gap: 22px;
+    font-size: 0.95rem;
+}
+
+.what-i-learned-section {
+    scroll-margin-top: 90px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    border-top: 1px solid var(--border);
+}
+
+.learned-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.learned-card {
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 2px solid rgba(96, 165, 250, 0.35);
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.learned-card--entrepreneurship {
+    border-top-color: #60a5fa;
+}
+
+.learned-card--industry {
+    border-top-color: #38bdf8;
+}
+
+.learned-card--challenges {
+    border-top-color: #818cf8;
+}
+
+.learned-card--tines {
+    border-top-color: #3b82f6;
+}
+
+.learned-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: 0 14px 30px rgba(8, 13, 24, 0.45);
+}
+
+.learned-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.learned-icon {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(96, 165, 250, 0.1);
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.learned-badge {
+    padding: 4px 11px;
+    border-radius: 20px;
+    background: rgba(96, 165, 250, 0.1);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.learned-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.32rem;
+    line-height: 1.35;
+    color: var(--text);
+    margin-bottom: 16px;
+}
+
+.learned-card p {
+    color: var(--muted);
+    font-size: 0.96rem;
+    line-height: 1.72;
+}
+
+.learned-card p+p {
+    margin-top: 14px;
+}
+
+.learned-card strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.reflection-subsection {
+    margin-top: 35px;
+    padding: 38px 40px;
+    background: linear-gradient(135deg, rgba(16, 24, 39, 0.98), rgba(96, 165, 250, 0.06));
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 12px;
+}
+
+.reflection-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.reflection-header .section-label {
+    margin-bottom: 0;
+}
+
+.reflection-subsection h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    line-height: 1.25;
+    color: var(--text);
+    margin-bottom: 18px;
+}
+
+.reflection-subsection p {
+    max-width: 860px;
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+.reflection-subsection p+p {
+    margin-top: 16px;
+}
+
+@media (max-width: 1100px) {
+    .nav-links {
+        gap: 16px;
+        font-size: 0.9rem;
+    }
+
+    .nav-button {
+        padding: 8px 14px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 850px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: var(--surface);
+        flex-direction: column;
+        padding: 25px;
+        text-align: center;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .learned-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        top: 70px;
+    }
+
+    .what-i-learned-section {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .learned-card,
+    .reflection-subsection {
+        padding: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .learned-card {
+        transition: none;
+    }
+
+    .learned-card:hover {
         transform: none;
     }
 }
