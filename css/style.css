@@ -316,6 +316,10 @@ section h2 {
     color: var(--muted);
 }
 
+.about-section p + p {
+    margin-top: 16px;
+}
+
 .text-link {
     display: inline-block;
     color: var(--accent);
@@ -390,6 +394,20 @@ section h2 {
 
 .contact-section {
     border-top: 1px solid var(--border);
+}
+
+.contact-email {
+    margin-top: 16px;
+    word-break: break-word;
+}
+
+.contact-email a {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.contact-email a:hover {
+    text-decoration: underline;
 }
 
 .contact-section .primary-button {
