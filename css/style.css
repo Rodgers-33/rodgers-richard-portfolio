@@ -1611,3 +1611,119 @@ section h2 {
         transform: none;
     }
 }
+
+
+/* =========================
+   LEARN MORE: VALUES
+========================= */
+
+.values-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.value-spotlight {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 28px;
+    align-items: stretch;
+    padding: 34px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-spotlight--collaboration {
+    border-left-color: #60a5fa;
+}
+
+.value-spotlight--learning {
+    border-left-color: #38bdf8;
+}
+
+.value-spotlight--quality {
+    border-left-color: #818cf8;
+}
+
+.value-spotlight:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 28px rgba(8, 13, 24, 0.4);
+}
+
+.value-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.value-principle h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.45rem;
+    line-height: 1.3;
+    color: var(--text);
+    margin-bottom: 14px;
+}
+
+.value-principle p {
+    color: var(--muted);
+    font-size: 0.96rem;
+    line-height: 1.75;
+}
+
+.value-experience-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 24px 26px;
+    background: rgba(8, 13, 24, 0.55);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.value-experience-box .value-field-label {
+    margin-bottom: 10px;
+}
+
+.value-experience-box p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.72;
+}
+
+.value-experience-box strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+@media (max-width: 850px) {
+    .value-spotlight {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 26px;
+    }
+}
+
+@media (max-width: 600px) {
+    .value-spotlight {
+        padding: 22px;
+    }
+
+    .value-experience-box {
+        padding: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .value-spotlight {
+        transition: none;
+    }
+
+    .value-spotlight:hover {
+        transform: none;
+    }
+}
